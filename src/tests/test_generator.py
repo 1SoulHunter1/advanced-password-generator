@@ -8,8 +8,8 @@ length validation, and character exclusion.
 import pytest
 import string
 
-from src.app.generator import build_charset, generate_password
-from src.app.config import (
+from app.generator import build_charset, generate_password
+from app.config import (
     DEFAULT_LENGTH,
     DEFAULT_SYMBOLS,
     DIGITS,

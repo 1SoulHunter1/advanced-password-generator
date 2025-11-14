@@ -8,8 +8,8 @@ and error message accuracy.
 import pytest
 from pydantic import ValidationError
 
-from src.app.validators import PasswordOptions
-from src.app.config import (
+from app.validators import PasswordOptions
+from app.config import (
     DEFAULT_LENGTH,
     DEFAULT_SYMBOLS,
     DIGITS,
